@@ -21,11 +21,12 @@ export const SITE = {
   name: "Zymar Movers & Packers",
   brand: "Zymar",
   tagline: "आपका सामान हमारी ज़िम्मेदारी",
-  domain: "https://shift8.in",
-  phone: "+91 8439973125",
-  phoneRaw: "+918439973125",
-  waLink: "https://wa.me/918439973125",
-  email: "info@shift8.in",
+  domain: "https://zymar.in",
+  phone: "+91 7466811018",
+  phoneRaw: "+917466811018",
+  waLink: "https://wa.me/917466811018",
+  email: "support@zymar.in",
+  founderEmail: "nikhil@zymar.in",
   addressLocality: "Haridwar",
   addressRegion: "Uttarakhand",
   addressCountry: "IN",
@@ -33,7 +34,7 @@ export const SITE = {
   streetAddress: "Haridwar, Uttarakhand",
   geo: { lat: 29.9457, lng: 78.1642 },
   description:
-    "India's premium movers & packers. Home shifting, office relocation and moving services across India, coordinated from our Haridwar hub.",
+    "Zymar Movers & Packers — India's premium movers and packers. House shifting, office relocation, packing and intercity moving across India, coordinated from our Haridwar hub.",
 };
 
 /** Maps a city slug to its Haridwar-origin route slug where one exists. */
@@ -177,7 +178,7 @@ export const SERVICES: ServiceInfo[] = [
         a: "Yes — corporate moves between metros run on dedicated vehicles with IT-safe packing and coordination at both ends.",
       },
     ],
-    related: ["commercial-relocation", "warehouse-storage", "intercity-moving"],
+    related: ["house-shifting", "packing-services", "intercity-moving"],
   },
   {
     slug: "intercity-moving",
@@ -203,7 +204,7 @@ export const SERVICES: ServiceInfo[] = [
       "Families relocating to another city",
       "Professionals moving for a new job",
       "Students or couples moving rented apartments",
-      "Businesses shifting offices or warehouses across cities",
+      "Businesses shifting offices across cities",
     ],
     included: [
       "Full packing, loading, transit and unloading",
@@ -226,7 +227,7 @@ export const SERVICES: ServiceInfo[] = [
         a: "For month-end and weekend slots, book 7–10 days ahead. Mid-month weekday moves can often be arranged within a few days.",
       },
     ],
-    related: ["house-shifting", "office-relocation", "car-transportation"],
+    related: ["house-shifting", "office-relocation", "packing-services"],
   },
   {
     slug: "packing-services",
@@ -275,146 +276,6 @@ export const SERVICES: ServiceInfo[] = [
     related: ["house-shifting", "loading-unloading"],
   },
   {
-    slug: "car-transportation",
-    name: "Car Transportation",
-    h1: "Car Transportation Services Across India",
-    short:
-      "Enclosed and open car carriers with door-to-door delivery across India — insured, GPS-tracked, and photograph-verified.",
-    bullets: [
-      "Single-car and multi-car carriers, both open and enclosed",
-      "Pre-loading and pre-delivery condition photos",
-      "Fuel drained to safe levels for interstate transport",
-      "Insurance-in-transit available on request",
-    ],
-    process: [
-      "Vehicle inspection and condition report",
-      "Loading on car carrier with wheel straps",
-      "Real-time GPS tracking through transit",
-      "Delivery inspection and signed handover",
-    ],
-    whoFor: [
-      "Anyone relocating with a car to another city",
-      "Students and professionals moving across states",
-      "Dealers and fleets shipping multiple vehicles",
-      "Second-car owners using their own relocation logistics",
-    ],
-    included: [
-      "Open or enclosed carrier",
-      "Condition photos before and after",
-      "GPS tracking through transit",
-      "Insurance-in-transit on request",
-      "Documentation for interstate movement",
-    ],
-    faqs: [
-      {
-        q: "Is car transport door-to-door?",
-        a: "Yes — we pick up your car from your address and deliver it to your new address, with condition photos recorded at both stages.",
-      },
-      {
-        q: "Open or enclosed carrier — which should I choose?",
-        a: "Enclosed carriers give maximum protection for premium vehicles; open carriers are the more common, cost-effective choice for standard cars. We quote both.",
-      },
-      {
-        q: "Do you deliver cars on the same route as household goods?",
-        a: "Cars travel on specialised carriers, separately from household loads, for safety and compliance.",
-      },
-    ],
-    related: ["bike-transportation", "intercity-moving"],
-  },
-  {
-    slug: "bike-transportation",
-    name: "Bike Transportation",
-    h1: "Bike Transportation Services Across India",
-    short:
-      "Safe two-wheeler transit across India with professional crating, foam padding, and transit insurance.",
-    bullets: [
-      "Wooden crating or heavy-duty polythene wrap based on route length",
-      "Fuel drained and battery terminals disconnected for safety",
-      "Door pickup and door delivery — no need to visit a transport nagar",
-      "Insurance-in-transit and full documentation",
-    ],
-    process: [
-      "Bike inspection and condition photos",
-      "Draining fuel, disconnecting battery, packing",
-      "Loading with straps and edge protection",
-      "GPS-tracked transit and doorstep handover",
-    ],
-    whoFor: [
-      "Bike owners relocating between cities",
-      "People transporting a single two-wheeler to a family member",
-      "Enthusiasts moving premium or vintage bikes",
-      "Anyone avoiding the hassle of transport nagars",
-    ],
-    included: [
-      "Crating or multi-layer wrap",
-      "Condition photos pre and post transit",
-      "Door pickup and door delivery",
-      "Insurance-in-transit on request",
-    ],
-    faqs: [
-      {
-        q: "How long does bike transport between cities take?",
-        a: "Timelines depend on distance — short corridors take a couple of days, while cross-country routes can take a week. You get a committed window.",
-      },
-      {
-        q: "Is my bike safe from scratches?",
-        a: "Yes — fuel is drained, the battery is disconnected, and the bike is crated or multi-layer wrapped with edge protection before loading.",
-      },
-      {
-        q: "Do you pick up from my home?",
-        a: "Yes — doorstep pickup and delivery are standard, so you never have to go to a transport terminal.",
-      },
-    ],
-    related: ["car-transportation", "intercity-moving"],
-  },
-  {
-    slug: "warehouse-storage",
-    name: "Warehouse & Storage",
-    h1: "Warehouse & Storage Services in India",
-    short:
-      "Secure, dry, monitored warehousing for household goods and business inventory — from a week to a year.",
-    bullets: [
-      "Clean, pest-controlled warehouse with 24×7 security",
-      "Palletised storage for household goods",
-      "Flexible short-term (1 week) and long-term (12+ months) plans",
-      "Retrieval within 24 hours of request",
-    ],
-    process: [
-      "Inventory intake with photos and tags",
-      "Palletised, wrapped, and stored",
-      "Monthly reports available on request",
-      "Delivery back to any address you specify",
-    ],
-    whoFor: [
-      "Families with a gap between two homes",
-      "Businesses storing inventory between seasons",
-      "People downsizing who need space, not disposal",
-      "Anyone moving abroad who needs long-term storage",
-    ],
-    included: [
-      "Clean, monitored warehouse space",
-      "Palletised, wrapped storage",
-      "24×7 security",
-      "Retrieval and re-delivery on request",
-      "Optional monthly condition reports",
-    ],
-    faqs: [
-      {
-        q: "How long can I store my goods?",
-        a: "Plans run from one week to twelve months or more — short-term and long-term both work, with transparent per-month pricing.",
-      },
-      {
-        q: "Is the warehouse secure?",
-        a: "Yes — a clean, pest-controlled facility with 24×7 security, palletised and wrapped storage for every item.",
-      },
-      {
-        q: "How quickly can I get my goods back?",
-        a: "Retrieval is executed within 24 hours of your request, and delivery back to any address you specify.",
-      },
-    ],
-    related: ["house-shifting", "office-relocation"],
-  },
-  {
     slug: "loading-unloading",
     name: "Loading & Unloading",
     h1: "Loading & Unloading Services in India",
@@ -460,56 +321,9 @@ export const SERVICES: ServiceInfo[] = [
     ],
     related: ["packing-services", "house-shifting"],
   },
-  {
-    slug: "commercial-relocation",
-    name: "Commercial Relocation",
-    h1: "Commercial & Industrial Relocation Across India",
-    short:
-      "Factory, workshop, and warehouse relocation with heavy-lifting equipment and coordinated logistics.",
-    bullets: [
-      "Machinery packing, skidding, and crating",
-      "Cranes, forklifts, and hydraulic trolleys",
-      "Multi-vehicle convoys with route planning",
-      "Full documentation and insurance coordination",
-    ],
-    process: [
-      "Site survey and lifting plan",
-      "Machinery dismantling and crating",
-      "Loading with cranes / forklifts",
-      "Convoy transit with GPS monitoring",
-      "Reassembly and commissioning at new site",
-    ],
-    whoFor: [
-      "Factories relocating plant and machinery",
-      "Warehouses moving inventory and racking",
-      "Workshops shifting equipment between premises",
-      "Businesses moving across cities or states",
-    ],
-    included: [
-      "Heavy-lifting equipment as required",
-      "Machinery packing, crating and skidding",
-      "Multi-vehicle logistics and route planning",
-      "Documentation and insurance coordination",
-    ],
-    faqs: [
-      {
-        q: "Can you move heavy machinery?",
-        a: "Yes — with cranes, forklifts and hydraulic trolleys as required, plus skidding and crating for delicate plant equipment.",
-      },
-      {
-        q: "Do you plan multi-vehicle moves?",
-        a: "Yes — larger relocations run as coordinated convoys with route planning and GPS monitoring for every vehicle.",
-      },
-      {
-        q: "Is industrial relocation available across cities?",
-        a: "Yes — commercial and industrial moves are arranged across India with documentation and insurance coordination.",
-      },
-    ],
-    related: ["office-relocation", "warehouse-storage", "intercity-moving"],
-  },
 ];
 
-export const NAV_SERVICES = SERVICES.slice(0, 6);
+export const NAV_SERVICES = SERVICES;
 
 export const HOME_FAQS: FAQ[] = [
   {
@@ -537,8 +351,8 @@ export const HOME_FAQS: FAQ[] = [
     a: "No. Site or video surveys and detailed written quotations are completely free. Our quotes are itemised and there are no hidden charges.",
   },
   {
-    q: "Can you move a single item — one bike, one sofa, one fridge?",
-    a: "Yes. We handle single-item transport regularly, including bikes, cars, refrigerators, LEDs, and one-piece furniture, with proper packing and doorstep delivery.",
+    q: "Can you move a single item — one sofa, one fridge, one cupboard?",
+    a: "Yes. We handle single-item moves regularly, including refrigerators, LEDs, and one-piece furniture, with proper packing and doorstep delivery.",
   },
   {
     q: "Which cities do you cover across India?",
@@ -553,16 +367,12 @@ export const HOME_FAQS: FAQ[] = [
     a: "Yes. All Zymar vehicles are GPS-enabled. You get a live tracking link and status updates from loading to delivery.",
   },
   {
-    q: "Do you offer storage / warehousing?",
-    a: "Yes. We offer clean, secure, pest-controlled warehouse storage from one week to twelve months — ideal for gap periods between moves.",
-  },
-  {
     q: "Are your movers verified and trained?",
     a: "Every Zymar crew member is background-verified, uniformed, and trained on packing standards, furniture handling, and customer conduct.",
   },
   {
-    q: "Do you handle office and factory relocation?",
-    a: "Yes. We handle office relocation, commercial shifting, and industrial machinery moves, including weekend and after-hours schedules to minimise business downtime.",
+    q: "Do you handle office relocation?",
+    a: "Yes. We handle office relocation for startups, SMEs and corporate branches, including weekend and after-hours schedules to minimise business downtime.",
   },
   {
     q: "What if something is damaged during the move?",
@@ -570,7 +380,7 @@ export const HOME_FAQS: FAQ[] = [
   },
   {
     q: "How do I get a quote from Zymar?",
-    a: "Call +91 8439973125, WhatsApp us, or use the Get Free Quote form. Our team responds within 15 minutes during business hours.",
+    a: "Call +91 7466811018, email support@zymar.in, WhatsApp us, or use the Get Free Quote form. Our team responds within 15 minutes during business hours.",
   },
 ];
 
@@ -591,7 +401,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "5. Discuss insurance openly. Transit insurance should be optional, priced clearly and based on declared value — not bundled secretly into the quote.",
       "6. Read the terms before paying. Get an itemised quotation, an inventory list, a committed delivery window, and payment terms in writing.",
       "7. Watch for fake reviews and too-good-to-be-true ratings. A few dozen detailed reviews from varied cities and dates are better evidence than a 5.0 rating with ten reviews.",
-      "Zymar answers all of these checks — call +91 8439973125 or WhatsApp us and test us before you move.",
+      "Zymar answers all of these checks — call +91 7466811018 or WhatsApp us and test us before you move.",
     ],
   },
   {
@@ -627,23 +437,6 @@ export const BLOG_POSTS: BlogPost[] = [
       "Insurance for distance. Anything over 300 km is worth covering with transit insurance on the declared value of your goods.",
       "Pack a personal bag. Documents, jewellery, chargers and a few days of clothes travel with you — never in the truck.",
       "Finally, keep the written quote, inventory and driver contact together. A calm, documented intercity move is the single biggest factor in a smooth transition.",
-    ],
-  },
-  {
-    slug: "how-to-transport-a-car-in-india",
-    title: "How to Transport a Car in India: A Complete Guide",
-    description:
-      "Open vs enclosed carriers, condition reports, documents, and insurance — everything to know before shipping your car to another city.",
-    date: "2026-04-16",
-    minutes: 5,
-    body: [
-      "Moving to a new city usually means deciding what to do with the car. Driving it on a 2,000 km route costs time, fuel and wear; selling it loses value. Car carriers solve this — here's what the process looks like in India.",
-      "Choose the carrier type. Open carriers are the common, cost-effective choice on busy routes. Enclosed carriers give maximum protection for premium, vintage or luxury cars. Ask for both quotes and decide based on your car's value.",
-      "The condition report is your safeguard. A professional transporter photographs the car (exterior panels, wheels, odometer, fuel level) before loading and again before delivery. Never skip this step.",
-      "Documents you'll need: the original RC, an NOC copy where required, and the driver's licence of the person handing over the keys. The transporter handles movement permits and fuel-drain formalities.",
-      "Insurance-in-transit: while the transporter's third-party cover is mandatory, comprehensive insurance for your car's full declared value during transit is available on request and worth taking on long routes.",
-      "At delivery, inspect before you sign. Check the photographs against the car, note any discrepancies on the handover sheet, and only then release the keys.",
-      "At Zymar, car transport is door-to-door with pre- and post-transit photos, GPS tracking and optional insurance — call +91 8439973125 for a quote.",
     ],
   },
   {
@@ -708,7 +501,7 @@ export const BLOG_POSTS: BlogPost[] = [
     minutes: 6,
     body: [
       "Haridwar to Delhi is our most-run route, and for good reason: it's a five-to-six-hour highway drive on NH-334 and NH-9, and most shifts complete in a single day of loading and delivery.",
-      "Typical cost (2026): 1 BHK ₹8,000–₹14,000. 2 BHK ₹12,000–₹22,000. 3 BHK ₹18,000–₹32,000. Full-house with vehicles ₹35,000+. Prices vary with floor, elevator availability, and packing depth.",
+      "Typical cost (2026): 1 BHK ₹8,000–₹14,000. 2 BHK ₹12,000–₹22,000. 3 BHK ₹18,000–₹32,000. Full-house with premium packing ₹35,000+. Prices vary with floor, elevator availability, and packing depth.",
       "Timeline: for morning loading in Haridwar, most deliveries happen the same evening or by the following morning in Delhi.",
       "Route: NH-334 → NH-9 via Muzaffarnagar and Meerut. In monsoon or Kanwar Yatra season we route via Roorkee-Saharanpur for smoother transit.",
       "Delhi-side tips: check your society's move-in policy, service-lift booking, and drop-off timing. Many Delhi societies allow moves only between 9 AM and 6 PM, and some require prior written approval.",

@@ -10,7 +10,7 @@ const reviews = [
   {
     name: "Amit Verma",
     city: "Mumbai",
-    text: "Car shift kar di humari Mumbai se Pune, zero scratch. Driver bhai bhot acche the.",
+    text: "Mumbai se Pune ghar ka saman shift karaya, ek bhi carton damage nahi hua. Team bhot acche the.",
   },
   {
     name: "Suresh Patel",
@@ -35,7 +35,7 @@ const reviews = [
   {
     name: "Karan Mehta",
     city: "Chandigarh",
-    text: "Bike transport karayi thi, bike bilkul nayi jaisi pahunchi. Bhot badhiya service.",
+    text: "Packing ka kaam itni imaandari se kiya ki har cheez label ke saath sahi room me pahunchi. Bhot badhiya service.",
   },
   {
     name: "Manish Kumar",

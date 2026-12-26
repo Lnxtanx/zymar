@@ -2,6 +2,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { createClient } from "@supabase/supabase-js";
 import type { Database } from "@/integrations/supabase/types";
+import { sendEnquiryEmail } from "@/lib/email.server";
 
 function serverClient() {
   const url = process.env.SUPABASE_URL!;
@@ -64,7 +65,13 @@ export const submitEnquiry = createServerFn({ method: "POST" })
     };
     const { error } = await sb.from("enquiries").insert(payload);
     if (error) throw new Error(error.message);
-    return { ok: true };
+    let emailSent = false;
+    try {
+      emailSent = await sendEnquiryEmail(payload);
+    } catch (err) {
+      console.error("[enquiry-email] Unexpected error:", err);
+    }
+    return { ok: true, emailSent };
   });
 
 const feedbackSchema = z.object({

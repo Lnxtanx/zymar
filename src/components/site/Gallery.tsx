@@ -1,13 +1,6 @@
 import { SectionTitle } from "./SectionTitle";
 
 const moves = [
-  {
-    src: "/recent-moves/car-with-emptystate.jpg",
-    alt: "Zymar car transporter with space ready for your car",
-  },
-  { src: "/recent-moves/car-loaded.jpg", alt: "Car loaded for transport by the Zymar team" },
-  { src: "/recent-moves/bike-pack.jpg", alt: "Bike packed for safe transport by Zymar" },
-  { src: "/recent-moves/pre-load-car.jpg", alt: "Car prepared for loading by the Zymar team" },
   { src: "/recent-moves/move-1.png", alt: "Zymar truck at a residential pickup" },
   { src: "/recent-moves/move-2.png", alt: "Boxes packed and loaded inside a Zymar truck" },
   { src: "/recent-moves/move-8.png", alt: "Packed household items staged for placement" },

@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { CITIES, ROUTES, SERVICES, BLOG_POSTS } from "@/data/seo";
+import { CITIES, ROUTES, SERVICES, BLOG_POSTS, SITE } from "@/data/seo";
 
-const BASE_URL = "https://shift8.in";
+const BASE_URL = SITE.domain;
 
 interface SitemapEntry {
   path: string;
@@ -15,6 +15,9 @@ export const Route = createFileRoute("/sitemap.xml")({
       GET: async () => {
         const entries: SitemapEntry[] = [
           { path: "/", changefreq: "weekly", priority: "1.0" },
+          { path: "/services", changefreq: "monthly", priority: "0.8" },
+          { path: "/packers-and-movers", changefreq: "monthly", priority: "0.8" },
+          { path: "/routes", changefreq: "monthly", priority: "0.8" },
           { path: "/blog", changefreq: "weekly", priority: "0.6" },
           ...SERVICES.map((s) => ({ path: `/services/${s.slug}`, changefreq: "monthly" as const, priority: "0.8" })),
           ...CITIES.map((c) => ({ path: `/packers-and-movers/${c.slug}`, changefreq: "monthly" as const, priority: "0.9" })),

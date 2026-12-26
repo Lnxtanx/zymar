@@ -23,7 +23,7 @@ export const UK_CITIES: CityInfo[] = [
     ],
     notes: [
       "As the home city, Haridwar gets our largest, most experienced crews and nearest dispatch.",
-      "SIDCUL Haridwar industrial moves are handled with plant-aware packing and access coordination.",
+      "SIDCUL Haridwar household and office moves are handled with careful packing and access coordination.",
       "Local Haridwar moves are often completed fully within a single day, including surveys.",
     ],
     routes: [],
@@ -38,7 +38,7 @@ export const UK_CITIES: CityInfo[] = [
       },
       {
         q: "Do you handle SIDCUL and BHEL Haridwar moves?",
-        a: "Yes — industrial and township relocations are a regular part of our Haridwar work, with plant-aware packing and access coordination.",
+        a: "Yes — household and office relocations in SIDCUL and BHEL Haridwar are a regular part of our work, with careful packing and access coordination.",
       },
     ],
   },
@@ -152,18 +152,18 @@ export const UK_CITIES: CityInfo[] = [
     state: "Uttarakhand",
     isNational: false,
     intro:
-      "Industrial-belt Rudrapur moves — factory transfers, SIDCUL households, and cross-city shifts.",
+      "Rudrapur packers and movers — SIDCUL households, offices, and cross-city shifts.",
     areas: ["SIDCUL", "Awas Vikas", "Kichha Road", "Metropolis Mall Area"],
     notes: [
-      "Rudrapur's SIDCUL industrial zone has frequent factory-transfer work with plant-aware packing.",
+      "Household and office shifts around Rudrapur's SIDCUL belt are handled with careful packing.",
       "Employee-family shifts between Rudrapur and metros are regular dispatch jobs.",
       "Interstate moves out of Rudrapur are handled with permit and documentation management.",
     ],
     routes: [],
     faqs: [
       {
-        q: "Can you move a factory or plant employee's household from Rudrapur?",
-        a: "Yes — industrial and employee relocations are a core part of our Rudrapur work, with careful staging and scheduling.",
+        q: "Can you move a household or office from Rudrapur?",
+        a: "Yes — household and office relocations are a core part of our Rudrapur work, with careful staging and scheduling.",
       },
       {
         q: "How fast is a local Rudrapur move?",
@@ -203,18 +203,18 @@ export const UK_CITIES: CityInfo[] = [
     state: "Uttarakhand",
     isNational: false,
     intro:
-      "Kashipur relocation — industrial, residential, and long-distance moves handled end to end.",
+      "Kashipur relocation — residential, office, and long-distance moves handled end to end.",
     areas: ["Ramnagar Road", "Jaspur Road", "Dhakia"],
     notes: [
-      "Kashipur's small-industry belt drives steady business and family relocations.",
+      "Kashipur's business and residential areas drive steady office and family relocations.",
       "Long-distance moves are routed for smooth, steady highway transit.",
       "Local moves complete quickly with our nearest dispatch.",
     ],
     routes: [],
     faqs: [
       {
-        q: "Can you handle both business and household moves in Kashipur?",
-        a: "Yes — we relocate homes, shops and small industrial units across Kashipur and beyond.",
+        q: "Can you handle both office and household moves in Kashipur?",
+        a: "Yes — we relocate homes and offices across Kashipur and beyond.",
       },
       {
         q: "Do you offer long-distance moves out of Kashipur?",
@@ -332,10 +332,10 @@ export const UK_CITIES: CityInfo[] = [
     region: "Uttarakhand",
     state: "Uttarakhand",
     isNational: false,
-    intro: "Bahadrabad industrial and residential moves, including SIDCUL Haridwar transfers.",
+    intro: "Bahadrabad household and office moves, including SIDCUL Haridwar transfers.",
     areas: ["Bahadrabad Chowk", "Salempur", "Pathri"],
     notes: [
-      "Industrial transfers tied to SIDCUL Haridwar are regular work.",
+      "Household and office transfers tied to SIDCUL Haridwar are regular work.",
       "Residential moves between Bahadrabad and the city core run daily.",
       "Hub proximity allows responsive scheduling.",
     ],
@@ -343,7 +343,7 @@ export const UK_CITIES: CityInfo[] = [
     faqs: [
       {
         q: "Do you handle SIDCUL-related moves from Bahadrabad?",
-        a: "Yes — industrial transfers involving SIDCUL Haridwar are a core part of our Bahadrabad work.",
+        a: "Yes — household and office relocations involving SIDCUL Haridwar are a core part of our Bahadrabad work.",
       },
       {
         q: "How responsive is moving in Bahadrabad?",
@@ -357,22 +357,22 @@ export const UK_CITIES: CityInfo[] = [
     region: "Uttarakhand",
     state: "Uttarakhand",
     isNational: false,
-    intro: "SIDCUL factory employee transfers, plant asset relocation, and staff housing moves.",
+    intro: "SIDCUL staff housing moves, household packing, and office relocation.",
     areas: ["Sector 1", "Sector 2", "Sector 3", "Sector 4", "Sector 5"],
     notes: [
-      "Industrial estate relocations need plant-aware packing and staging.",
+      "Household and office moves in the industrial estate need careful packing and staging.",
       "Employee household transfers across SIDCUL sectors are regular work.",
-      "Heavy and sensitive items handled with the right equipment and care.",
+      "Heavy and sensitive household items handled with the right equipment and care.",
     ],
     routes: [],
     faqs: [
       {
-        q: "Can you relocate factory assets within SIDCUL Haridwar?",
-        a: "Yes — we move plant, machinery, fixtures and staff housing within the industrial estate with proper equipment and care.",
+        q: "Can you relocate a household within SIDCUL Haridwar?",
+        a: "Yes — we pack and move household goods and office items across SIDCUL sectors with proper care.",
       },
       {
         q: "Do you handle employee household transfers in SIDCUL?",
-        a: "Yes — staff housing relocations across the sectors are a regular part of our industrial work.",
+        a: "Yes — staff housing relocations across the sectors are a regular part of our work.",
       },
     ],
   },

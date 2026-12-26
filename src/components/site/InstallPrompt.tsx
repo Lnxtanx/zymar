@@ -10,7 +10,7 @@ export function InstallPrompt() {
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (window.matchMedia("(display-mode: standalone)").matches) return;
-    if (sessionStorage.getItem("shift8-install-dismissed")) return;
+    if (sessionStorage.getItem("zymar-install-dismissed")) return;
 
     function onBIP(e: Event) {
       e.preventDefault();
@@ -45,7 +45,7 @@ export function InstallPrompt() {
             </button>
             <button
               onClick={() => {
-                sessionStorage.setItem("shift8-install-dismissed", "1");
+                sessionStorage.setItem("zymar-install-dismissed", "1");
                 setVisible(false);
               }}
               className="rounded-lg px-3 py-1.5 text-xs text-foreground/60"
@@ -54,7 +54,7 @@ export function InstallPrompt() {
             </button>
           </div>
         </div>
-        <button onClick={() => { sessionStorage.setItem("shift8-install-dismissed", "1"); setVisible(false); }}
+        <button onClick={() => { sessionStorage.setItem("zymar-install-dismissed", "1"); setVisible(false); }}
                 className="text-foreground/40 hover:text-foreground">
           <X size={16} />
         </button>

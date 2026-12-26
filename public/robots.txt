@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shift8.in/sitemap.xml
+Sitemap: https://zymar.in/sitemap.xml

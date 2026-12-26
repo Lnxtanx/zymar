@@ -34,18 +34,11 @@ export const Route = createFileRoute("/enquiry")({
 
 const SERVICES = [
   "House Shifting",
+  "Local Shifting",
   "Office Relocation",
-  "Commercial Relocation",
   "Intercity Moving",
-  "Car Transport",
-  "Bike Transport",
-  "Storage",
   "Packing Only",
-  "Mini Truck",
-  "Send Parcel",
-  "Car & Bike Transport",
-  "International Moving",
-  "Commercial Transport",
+  "Loading & Unloading",
   "Other",
 ];
 
@@ -115,11 +108,11 @@ function EnquiryForm({ initialService }: { initialService: string }) {
                 moving quote.
               </p>
               <a
-                href="tel:8439973125"
+                href="tel:7466811018"
                 className="inline-flex items-center gap-2 rounded-xl px-6 py-3 font-bold text-white"
                 style={{ background: "var(--cta-bg)" }}
               >
-                Call Us Now: 8439973125
+                Call Us Now: 7466811018
               </a>
             </div>
           ) : (
@@ -219,8 +212,8 @@ function EnquiryForm({ initialService }: { initialService: string }) {
 
               <p className="text-xs text-foreground/50 text-center">
                 Ya direct call karein:{" "}
-                <a href="tel:8439973125" className="text-red">
-                  8439973125
+                <a href="tel:7466811018" className="text-red">
+                  7466811018
                 </a>
               </p>
             </form>

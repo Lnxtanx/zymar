@@ -10,6 +10,15 @@ export function localBusinessJsonLd() {
     url: SITE.domain,
     telephone: SITE.phone,
     email: SITE.email,
+    founder: { "@type": "Person", name: "Nikhil", email: SITE.founderEmail },
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      email: SITE.email,
+      telephone: SITE.phone,
+      areaServed: "IN",
+      availableLanguage: ["en", "hi"],
+    },
     image: `${SITE.domain}/og-image.png`,
     priceRange: "₹₹",
     address: {

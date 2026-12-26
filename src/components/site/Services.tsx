@@ -1,4 +1,4 @@
-import { Home, Building2, Package, Bike, Warehouse, Car, Truck, ArrowRight } from "lucide-react";
+import { Home, Building2, Package, Truck, ArrowRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { SectionTitle } from "./SectionTitle";
 import { NAV_SERVICES } from "@/data/seo";
@@ -8,9 +8,6 @@ const icons: Record<string, typeof Home> = {
   "office-relocation": Building2,
   "intercity-moving": Truck,
   "packing-services": Package,
-  "car-transportation": Car,
-  "bike-transportation": Bike,
-  "warehouse-storage": Warehouse,
 };
 
 export function Services() {
@@ -20,7 +17,7 @@ export function Services() {
         <SectionTitle
           eyebrow="Our Services"
           title={<>Moving India, One Shift at a Time</>}
-          subtitle="From a single apartment to a multi-floor office, Zymar delivers premium relocation across every major Indian city."
+          subtitle="From a single apartment to a multi-floor office, Zymar delivers professional packers and movers services across every major Indian city."
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">

@@ -1,16 +1,12 @@
 import {
   ArrowRight,
-  Bike,
   Building2,
-  Car,
   Crown,
   Handshake,
   Home,
   Images,
   MapPin,
   Package,
-  Plane,
-  Route,
   ShieldCheck,
   Star,
   Truck,
@@ -20,14 +16,12 @@ import { Link } from "@tanstack/react-router";
 import { HeroContact } from "./ContactActions";
 
 const services = [
-  { icons: [Truck], label: "Mini Truck", description: "Local shifting" },
-  { icons: [Package], label: "Send Parcel", description: "Pickup & delivery" },
   { icons: [Home], label: "House Shifting", description: "Packers & movers" },
-  { icons: [Car, Bike], label: "Car & Bike Transport", description: "Safe & secure", isNew: true },
+  { icons: [MapPin], label: "Local Shifting", description: "Within your city" },
   { icons: [Building2], label: "Office Relocation", description: "Move your workspace" },
-  { icons: [Route], label: "Intercity Moving", description: "India-wide transport" },
-  { icons: [Plane], label: "International Moving", description: "Worldwide relocation" },
-  { icons: [Truck], label: "Commercial Transport", description: "Full truck booking" },
+  { icons: [Truck], label: "Intercity Moving", description: "India-wide relocation" },
+  { icons: [Package], label: "Packing Only", description: "Fragile-safe packing" },
+  { icons: [Handshake], label: "Loading & Unloading", description: "Trained labour crew" },
 ];
 
 export function Hero() {
@@ -51,7 +45,7 @@ export function Hero() {
               Across <em>India</em>
             </span>
           </h1>
-          <p className="home-hero-tagline">Your reliable logistics partner.</p>
+          <p className="home-hero-tagline">Your reliable movers &amp; packers partner.</p>
           <ul className="home-benefits">
             <li>
               <ShieldCheck aria-hidden="true" /> Safe &amp; Secure
@@ -93,9 +87,8 @@ export function Hero() {
             Move anything, anywhere in India and beyond.
           </p>
           <div className="home-service-links">
-            {services.map(({ icons, label, description, isNew }) => (
+            {services.map(({ icons, label, description }) => (
               <Link key={label} to="/enquiry" search={{ service: label }}>
-                {isNew && <span className="home-service-new">NEW</span>}
                 <span className="home-service-icons">
                   {icons.map((Icon, index) => (
                     <Icon key={index} aria-hidden="true" />

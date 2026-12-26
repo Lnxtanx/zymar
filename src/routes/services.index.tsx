@@ -12,7 +12,7 @@ export const Route = createFileRoute("/services/")({
     const url = `${SITE.domain}/services`;
     const title = "Packers and Movers Services in India | Zymar";
     const description =
-      "Explore Zymar's moving services in India — house shifting, office relocation, intercity moving, car & bike transport, packing, storage and loading services.";
+      "Explore Zymar's packers and movers services in India — house shifting, office relocation, intercity moving, professional packing, and loading & unloading.";
     return {
       meta: [
         { title },
@@ -74,8 +74,8 @@ function ServicesIndex() {
             Packers &amp; Movers Services in India
           </h1>
           <p className="text-lg text-foreground/80 leading-relaxed mb-8 max-w-3xl">
-            Zymar offers complete relocation services across India — from household shifting and
-            office relocation to intercity moving, vehicle transport, packing, and secure storage.
+            Zymar offers complete packers and movers services across India — from household shifting
+            and office relocation to intercity moving, professional packing, and loading &amp; unloading.
           </p>
           <div className="flex flex-wrap gap-3">
             <a

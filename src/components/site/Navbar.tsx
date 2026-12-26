@@ -90,7 +90,7 @@ export function Navbar({ home = false }: { home?: boolean }) {
 
           <div className={home ? "home-nav-actions" : "hidden shrink-0 items-center gap-3 lg:flex"}>
             <a
-              href="tel:+918439973125"
+              href="tel:+917466811018"
               className={
                 home
                   ? "home-nav-phone"
@@ -139,7 +139,7 @@ export function Navbar({ home = false }: { home?: boolean }) {
             </Link>
           ))}
           <a
-            href="tel:+918439973125"
+            href="tel:+917466811018"
             className="mt-2 flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 font-semibold text-white"
           >
             <Phone size={16} aria-hidden="true" /> Call Now

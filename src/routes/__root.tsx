@@ -80,7 +80,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "India's premium movers & packers. House shifting, office relocation, car & bike transport across India — GPS-tracked, transparent pricing.",
+          "Zymar Movers & Packers — house shifting, office relocation, packing and intercity moving across India. GPS-tracked, transparent pricing.",
       },
       { name: "theme-color", content: "#F7F5FC" },
       { property: "og:type", content: "website" },
@@ -90,12 +90,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         property: "og:description",
         content:
-          "India's premium movers & packers. House shifting, office relocation, car & bike transport across India — GPS-tracked, transparent pricing.",
+          "Zymar Movers & Packers — house shifting, office relocation, packing and intercity moving across India. GPS-tracked, transparent pricing.",
       },
       {
         name: "twitter:description",
         content:
-          "India's premium movers & packers. House shifting, office relocation, car & bike transport across India — GPS-tracked, transparent pricing.",
+          "Zymar Movers & Packers — house shifting, office relocation, packing and intercity moving across India. GPS-tracked, transparent pricing.",
       },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:image", content: `${SITE.domain}/og-image.png` },

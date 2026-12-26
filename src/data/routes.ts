@@ -206,7 +206,7 @@ export const ROUTES: NationalRouteInfo[] = [
       },
       {
         q: "Do you move businesses on this corridor?",
-        a: "Yes — shops, offices and small industrial units move between the two cities regularly.",
+        a: "Yes — homes and offices move between the two cities regularly.",
       },
       {
         q: "How is pricing decided?",
@@ -481,7 +481,7 @@ export const DESTINATIONS: DestinationInfo[] = [
     km: 1560,
     hours: "34–46 hrs",
     intro:
-      "Pune shifting from Haridwar — IT-park transfers, family relocation, storage-in-transit available.",
+      "Pune shifting from Haridwar — IT-park transfers, family relocation, and door-to-door delivery.",
   },
   {
     slug: "bangalore",

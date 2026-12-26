@@ -29,7 +29,7 @@ export const Route = createFileRoute("/packers-and-movers/$city")({
     const c = loaderData.city;
     const url = `${SITE.domain}/packers-and-movers/${params.city}`;
     const title = `Packers and Movers in ${c.name} | Zymar`;
-    const description = `Packers and movers in ${c.name}, ${c.state} — house shifting, office relocation, intercity and vehicle transport with GPS-tracked vehicles and written quotes from Zymar.`;
+    const description = `Packers and movers in ${c.name}, ${c.state} — house shifting, office relocation, packing and intercity moving with GPS-tracked vehicles and written quotes from Zymar.`;
     return {
       meta: [
         { title },

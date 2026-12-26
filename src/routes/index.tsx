@@ -14,7 +14,7 @@ export const Route = createFileRoute("/")({
   head: () => {
     const title = "Packers and Movers Across India | Zymar Movers & Packers";
     const description =
-      "Zymar — Packers and Movers Across India. Safe, affordable and reliable house shifting, office relocation, packing, loading, car and bike transportation services across India. Head office: Haridwar.";
+      "Zymar — Packers and Movers Across India. Safe, affordable and reliable house shifting, office relocation, intercity moving, packing and loading services across India. Head office: Haridwar.";
     return {
       meta: [
         { title },
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/")({
         {
           name: "keywords",
           content:
-            "packers and movers india, packers and movers across india, best packers and movers, house shifting services india, office relocation india, intercity moving india, car transport india, bike transport india, haridwar to delhi packers and movers",
+            "packers and movers india, packers and movers across india, best packers and movers, house shifting services india, office relocation india, intercity moving india, packing services india, loading unloading services, haridwar to delhi packers and movers",
         },
         { property: "og:title", content: title },
         { property: "og:description", content: description },
